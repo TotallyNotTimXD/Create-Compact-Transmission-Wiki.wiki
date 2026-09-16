@@ -1,4 +1,8 @@
-## The original wiki is only available in Russian and published on Telegram, this is a translated and formatted version to make the mod accessible for more players. All credit goes to [Prosto_chelovechic](https://modrinth.com/user/Prosto_chelovechic).
+**The original wiki is only available in Russian and published on Telegram, this is a translated and formatted version to make the mod accessible for more players. All credit goes to [Prosto_chelovechic](https://modrinth.com/user/Prosto_chelovechic).**
+
+***
+
+
 
 ### Compact Speed Regulator
 
