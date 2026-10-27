@@ -44,4 +44,4 @@ When applied to a [TFMG](https://modrinth.com/mod/create-tfmg) engine, reduces i
 
 ### Fuel Injector
 
-When applied to fluid pipes, automatically pumps fuel to [TFMG](https://modrinth.com/mod/create-tfmg) when powered.
+When applied to fluid pipes, automatically pumps fuel to [TFMG](https://modrinth.com/mod/create-tfmg) engines when powered without requiring a pump.
